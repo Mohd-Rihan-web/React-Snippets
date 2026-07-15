@@ -1,18 +1,10 @@
 import React from 'react'
-import Card from './Components/Card'
+import CardInfo from './Details/CardInfo'
 
 const App = () => {
   return (
     <div className='parent'>
-     <Card />
-     <Card />
-     <Card />
-     <Card />
-     <Card />
-     <Card />
-     <Card />
-     <Card />
-     <Card />
+     <CardInfo />
     </div>
   )
 }
